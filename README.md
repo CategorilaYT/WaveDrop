@@ -1,3 +1,9 @@
+See LICENSE for software licensing terms.
+See NOTICE for third-party components.
+See SECURITY.md for security vulnerability reports.
+See TRADEMARK.md for branding and identity rules.
+
+
 # WaveDrop
 
 **WaveDrop — Converta. Leve com você.**
