@@ -1,0 +1,85 @@
+# Security Policy
+
+## WaveDrop
+
+Thank you for helping improve the security of WaveDrop.
+
+If you discover a potential security vulnerability in WaveDrop, please
+report it responsibly instead of publicly disclosing the issue before it
+can be investigated.
+
+## Supported Versions
+
+Security fixes are generally focused on the latest publicly available
+release of WaveDrop.
+
+| Version        | Supported   |
+| -------------- | ----------- |
+| Beta 01        | Yes         |
+| Older versions | Best effort |
+
+## Reporting a Vulnerability
+
+Please report security vulnerabilities privately by email:
+
+**[contato.wavedrop@gmail.com](mailto:contato.wavedrop@gmail.com)**
+
+Please include, when possible:
+
+* WaveDrop version;
+* Android version;
+* device model;
+* description of the vulnerability;
+* steps required to reproduce it;
+* screenshots or logs that help demonstrate the issue;
+* potential impact of the vulnerability.
+
+Please do not include passwords, authentication tokens, private cookies,
+personal information or other sensitive credentials in a report.
+
+## What to Report
+
+Examples of security issues include:
+
+* unauthorized access to local application data;
+* unintended exposure of downloaded files;
+* credential or token leakage;
+* malicious code execution;
+* privilege escalation;
+* unintended network communication;
+* vulnerabilities introduced by WaveDrop's own code;
+* security problems caused by the application's handling of third-party
+  components.
+
+## What Is Not Considered a Security Vulnerability
+
+The following are generally outside the scope of this security policy:
+
+* YouTube availability or anti-bot restrictions;
+* videos unavailable because of third-party restrictions;
+* normal extraction failures;
+* bugs that do not have a security impact;
+* problems caused exclusively by modified or unofficial APKs;
+* vulnerabilities in unrelated third-party software that are not introduced
+  or exposed by WaveDrop.
+
+## Responsible Disclosure
+
+Please allow reasonable time for investigation and, when appropriate,
+development of a fix before publicly disclosing a vulnerability.
+
+WaveDrop does not guarantee a specific response or remediation time.
+
+## Contact
+
+Security reports:
+
+[contato.wavedrop@gmail.com](mailto:contato.wavedrop@gmail.com)
+
+Project:
+
+WaveDrop
+
+Developer:
+
+Thiago Batista
