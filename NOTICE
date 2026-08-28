@@ -1,0 +1,70 @@
+WaveDrop — Third-Party Notices
+
+Copyright (c) 2026 Thiago Batista
+
+WaveDrop incorporates and/or depends upon third-party software.
+Those components remain subject to their respective licenses and copyrights.
+
+────────────────────────────────────────
+
+yt-dlp
+
+Project:
+yt-dlp
+
+Repository:
+https://github.com/yt-dlp/yt-dlp
+
+yt-dlp is an independent open-source project and is not affiliated with
+WaveDrop.
+
+The WaveDrop application uses yt-dlp as a media extraction component.
+
+Users should consult the yt-dlp project and its license for the applicable
+copyright and usage terms.
+
+────────────────────────────────────────
+
+youtubedl-android
+
+Project:
+youtubedl-android
+
+Repository:
+https://github.com/JunkFood02/youtubedl-android
+
+Version used by WaveDrop:
+0.18.1
+
+This project provides Android integration for yt-dlp.
+
+The component remains subject to its own license and copyright notices.
+
+────────────────────────────────────────
+
+FFmpeg
+
+Project:
+FFmpeg
+
+Website:
+https://ffmpeg.org/
+
+FFmpeg is used for media processing and/or audio/video conversion.
+
+FFmpeg remains subject to its own license and applicable build configuration.
+
+────────────────────────────────────────
+
+WaveDrop
+
+The WaveDrop application, its original source code, interface, original
+graphics, branding, logo and project-specific implementation are maintained
+by Thiago Batista.
+
+WaveDrop is an independent project and is not affiliated with, endorsed by,
+or sponsored by yt-dlp, FFmpeg, YouTube, Google or the developers of the
+third-party components listed above.
+
+Contact:
+[contato.wavedrop@gmail.com](mailto:contato.wavedrop@gmail.com)
