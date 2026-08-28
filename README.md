@@ -3,6 +3,7 @@ See NOTICE for third-party components.
 See SECURITY.md for security vulnerability reports.
 See TRADEMARK.md for branding and identity rules.
 
+DOWNLOAD ➡️➡️➡️ https://wavedropmobile.lovable.app
 
 # WaveDrop
 
