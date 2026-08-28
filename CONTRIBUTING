@@ -1,0 +1,36 @@
+# Contributing to WaveDrop
+
+WaveDrop is currently maintained as a proprietary project.
+
+At this time, external code contributions and pull requests are not
+accepted.
+
+If you have found a bug, security vulnerability or have a feature suggestion,
+please contact:
+
+[contato.wavedrop@gmail.com](mailto:contato.wavedrop@gmail.com)
+
+## Bug Reports
+
+When reporting a bug, please provide:
+
+* WaveDrop version;
+* Android version;
+* device model;
+* steps to reproduce the problem;
+* relevant error messages or logs;
+* screenshots when applicable.
+
+## Security Issues
+
+Do not publicly disclose security vulnerabilities through GitHub Issues.
+
+Security vulnerabilities should be reported privately according to
+[SECURITY.md](SECURITY.md).
+
+## Third-Party Components
+
+WaveDrop uses third-party open-source components. Their respective licenses
+and copyright notices remain applicable.
+
+See [NOTICE](NOTICE) for additional information.
